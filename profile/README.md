@@ -7,26 +7,14 @@
 
   <br />
 
-  <p><strong>Featured Courses</strong></p>
+  <p><strong>Featured Skill Trees</strong></p>
   <p>
-    <a href="https://labex.io/courses/quick-start-with-linux"><img src="https://skilltrees.labex.app/badges/courses/quick-start-with-linux.svg?lang=en" alt="Quick Start with Linux" height="40" /></a>&nbsp;
-    <a href="https://labex.io/courses/shell-for-beginners"><img src="https://skilltrees.labex.app/badges/courses/shell-for-beginners.svg?lang=en" alt="Shell for Beginners" height="40" /></a>
+    <a href="https://labex.io/learn/linux"><img src="https://skilltrees.labex.app/badges/skilltrees/linux.svg?lang=en" alt="Linux" height="40" /></a>&nbsp;
+    <a href="https://labex.io/learn/devops"><strong>DevOps</strong></a>
   </p>
   <p>
-    <a href="https://labex.io/courses/docker-for-beginners"><img src="https://skilltrees.labex.app/badges/courses/docker-for-beginners.svg?lang=en" alt="Docker for Beginners" height="40" /></a>&nbsp;
-    <a href="https://labex.io/courses/kubernetes-for-beginners"><img src="https://skilltrees.labex.app/badges/courses/kubernetes-for-beginners.svg?lang=en" alt="Kubernetes for Beginners" height="40" /></a>
-  </p>
-  <p>
-    <a href="https://labex.io/courses/git-for-beginners"><img src="https://skilltrees.labex.app/badges/courses/git-for-beginners.svg?lang=en" alt="Git for Beginners" height="40" /></a>&nbsp;
-    <a href="https://labex.io/courses/ansible-for-beginners"><img src="https://skilltrees.labex.app/badges/courses/ansible-for-beginners.svg?lang=en" alt="Ansible for Beginners" height="40" /></a>
-  </p>
-  <p>
-    <a href="https://labex.io/courses/cybersecurity-labs-for-beginners"><img src="https://skilltrees.labex.app/badges/courses/cybersecurity-labs-for-beginners.svg?lang=en" alt="Cybersecurity Labs for Beginners" height="40" /></a>&nbsp;
-    <a href="https://labex.io/courses/kali-linux-for-beginners"><img src="https://skilltrees.labex.app/badges/courses/kali-linux-for-beginners.svg?lang=en" alt="Kali Linux for Beginners" height="40" /></a>
-  </p>
-  <p>
-    <a href="https://labex.io/courses/nmap-for-beginners"><img src="https://skilltrees.labex.app/badges/courses/nmap-for-beginners.svg?lang=en" alt="Nmap for Beginners" height="40" /></a>&nbsp;
-    <a href="https://labex.io/courses/aws-foundations-for-beginners"><img src="https://skilltrees.labex.app/badges/courses/aws-foundations-for-beginners.svg?lang=en" alt="AWS Foundations for Beginners" height="40" /></a>
+    <a href="https://labex.io/learn/cybersecurity"><img src="https://skilltrees.labex.app/badges/skilltrees/cybersecurity.svg?lang=en" alt="Cybersecurity" height="40" /></a>&nbsp;
+    <a href="https://labex.io/learn/aws"><img src="https://skilltrees.labex.app/badges/skilltrees/aws.svg?lang=en" alt="AWS" height="40" /></a>
   </p>
 
   <br />
