@@ -7,12 +7,23 @@
 
   <br />
 
+  <p>
+    <a href="https://apps.apple.com/app/id6765840991"><img src="https://cdn.jsdelivr.net/gh/labex-labs/files@master/images/badge-download-on-the-app-store.svg" alt="Download on the App Store" height="54" /></a>&nbsp;
+    <a href="https://apps.apple.com/app/id6765840991"><img src="https://cdn.jsdelivr.net/gh/labex-labs/files@master/images/badge-download-on-the-mac-app-store.svg" alt="Download on the Mac App Store" height="52" /></a>&nbsp;
+    <a href="https://www.youtube.com/@labexio"><img src="https://cdn.jsdelivr.net/gh/labex-labs/files@master/images/badge-watch-on-youtube.svg" alt="Watch on YouTube" height="54" /></a>
+  </p>
+
+  <br />
+
   <p><strong>Featured Skill Trees</strong></p>
   <p>
     <a href="https://labex.io/learn/linux"><img src="https://skilltrees.labex.app/badges/skilltrees/linux.svg?lang=en" alt="Linux" height="40" /></a>&nbsp;
-    <a href="https://labex.io/learn/devops"><strong>DevOps</strong></a>
+    <a href="https://labex.io/learn/git"><img src="https://skilltrees.labex.app/badges/skilltrees/git.svg?lang=en" alt="Git" height="40" /></a>&nbsp;
+    <a href="https://labex.io/learn/docker"><img src="https://skilltrees.labex.app/badges/skilltrees/docker.svg?lang=en" alt="Docker" height="40" /></a>
   </p>
+
   <p>
+    <a href="https://labex.io/learn/kubernetes"><img src="https://skilltrees.labex.app/badges/skilltrees/kubernetes.svg?lang=en" alt="Kubernetes" height="40" /></a>&nbsp;
     <a href="https://labex.io/learn/cybersecurity"><img src="https://skilltrees.labex.app/badges/skilltrees/cybersecurity.svg?lang=en" alt="Cybersecurity" height="40" /></a>&nbsp;
     <a href="https://labex.io/learn/aws"><img src="https://skilltrees.labex.app/badges/skilltrees/aws.svg?lang=en" alt="AWS" height="40" /></a>
   </p>
@@ -21,14 +32,6 @@
 
   <p><strong>Featured Playgrounds</strong></p>
   <p><a href="https://github.com/labex-labs/online-linux-terminal">Online Linux Terminal</a> · <a href="https://github.com/labex-labs/online-kali-linux">Online Kali Linux</a> · <a href="https://github.com/labex-labs/online-docker-playground">Online Docker Playground</a></p>
-
-  <br />
-
-  <p>
-    <a href="https://apps.apple.com/app/id6765840991"><img src="https://cdn.jsdelivr.net/gh/labex-labs/files@master/images/badge-download-on-the-app-store.svg" alt="Download on the App Store" height="54" /></a>&nbsp;
-    <a href="https://apps.apple.com/app/id6765840991"><img src="https://cdn.jsdelivr.net/gh/labex-labs/files@master/images/badge-download-on-the-mac-app-store.svg" alt="Download on the Mac App Store" height="52" /></a>&nbsp;
-    <a href="https://www.youtube.com/@labexio"><img src="https://cdn.jsdelivr.net/gh/labex-labs/files@master/images/badge-watch-on-youtube.svg" alt="Watch on YouTube" height="54" /></a>
-  </p>
 
   <br />
 
