@@ -37,8 +37,9 @@
   <br />
 
   <p>
-    <a href="https://apps.apple.com/app/id6765840991"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" height="54" /></a>&nbsp;
-    <a href="https://apps.apple.com/app/id6765840991"><img src="https://developer.apple.com/app-store/marketing/guidelines/images/badge-download-on-the-mac-app-store.svg" alt="Download on the Mac App Store" height="52" /></a>
+    <a href="https://apps.apple.com/app/id6765840991"><img src="https://cdn.jsdelivr.net/gh/labex-labs/files@master/images/badge-download-on-the-app-store.svg" alt="Download on the App Store" height="54" /></a>&nbsp;
+    <a href="https://apps.apple.com/app/id6765840991"><img src="https://cdn.jsdelivr.net/gh/labex-labs/files@master/images/badge-download-on-the-mac-app-store.svg" alt="Download on the Mac App Store" height="52" /></a>&nbsp;
+    <a href="https://www.youtube.com/@labexio"><img src="https://cdn.jsdelivr.net/gh/labex-labs/files@master/images/badge-watch-on-youtube.svg" alt="Watch on YouTube" height="54" /></a>
   </p>
 
   <br />
